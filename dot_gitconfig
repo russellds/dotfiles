@@ -1,0 +1,10 @@
+[safe]
+	directory = C:/Users/russellds/code/GitHub/azure/bicep-registry-modules
+[filter "lfs"]
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f
+	process = git-lfs filter-process
+	required = true
+[user]
+	name = Russell Slater
+	email = 457324+russellds@users.noreply.github.com
